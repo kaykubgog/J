@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<head>
+  <title>ABOUT ME</title>
+  <style>
+  @media (orientation: portrait) {
+  body {
+    display:none;
+  }
+  html::before{
+    content:"rotate your phone";
+    font-size:30px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+  }
+}
+  body{
+    background: black;
+    color: white;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+letter-spacing: 1px;
+}
+h2 {
+  font-weight: 600;
+}
+p {
+  color:grey;
+  font-family: 'Poppins', Sans-Serif;
+}
+.social img{
+  position:absolute;
+  display: flex;
+  gap: 15px;
+  width: 30px;
+}
+button {
+  position:absolute;
+  bottom: 10px;
+  left: 15px;
+}
+</style>
+</head>
+<body>
+<div class="social">
+<a href="https://x.com/thatisit777"><img src="X.jpg" style="right:0px"></a>
+<a href="https://github.com/kaykubgog"><img src="Github.jpg" style="right:40px"></a>
+<a href="https://t.me/Sosahehe"><img src="Telegram.jpg" style="right:80px"></a>
+</div>
+<h2>whoami</h2>
+<p>
+> user: джей  <br>
+> status: learning  <br>
+> interests: coding, linux, web experiments, music <br>
+>goal: build cool things and get a nice job
+</p>
+<p><button onclick="toggleMusic()">Play/Stop Music</button></p>
+<img src="GG2.png" style="
+position:fixed;
+bottom:0px;
+right:50px;
+width:200px;">
+<audio id="music" loop>
+  <source src="Carbon1.m4a" type="audio/mpeg">
+</audio>
+<script>
+function toggleMusic(){
+  var music = document.getElementById("music");
+
+  if(music.paused){
+    music.play();
+  }else{
+    music.pause();
+  }
+}
+</script>
+</body>
+</html>
